@@ -39,7 +39,7 @@
 
 ### 🚀 Projects & Engineering
 
-* **[Dynamic CV API Infrastructure](https://github.com/Kavallerya/devops-cv-app/infra)**: Production-grade deployment of a full-stack application on a GCP Kubernetes cluster. Implemented CI/CD pipelines via GitHub Actions, multi-stage Docker builds, and continuous observability using Prometheus & Grafana.
+* **[Dynamic CV API Infrastructure](https://github.com/Kavallerya/devops-cv-app-infra)**: Production-grade deployment of a full-stack application on a GCP Kubernetes cluster. Implemented CI/CD pipelines via GitHub Actions, multi-stage Docker builds, and continuous observability using Prometheus & Grafana.
 * **Cloud Billing Analytics Pipeline**: Telemetry and billing analytics solution built on GCP. Leveraged SQL in BigQuery for data transformation and Looker Studio for real-time cloud cost optimization tracking.
 * **OCI Capacity Hunter**: Bash-based automation tool interacting directly with Oracle Cloud APIs for aggressive provisioning of highly contested ARM compute resources in the Frankfurt region. Features built-in fault tolerance and logging for unattended execution.
 
